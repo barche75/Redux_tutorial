@@ -1,0 +1,56 @@
+## OS X
+.DS_Store
+
+## Xcode
+Build/
+build/
+*.xcodeproj/
+DerivedData/
+xcuserdata/
+Pods/
+project.xcworkspace
+
+## Logs
+Logs
+
+## Settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+## Other xcode files
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.xcscheme
+*.xcuserdatad
+*.markdown
+
+## CocoaPods
+Podfile.lock
+*.generated.swift
+
+## Swift Package Manager
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj
+.swiftpm
+
+## Fastlane
+fastlane/report.xml
+fastlane/screenshots
+/result
+/delivered
+
+fastlane/test_output/report.html
+
+fastlane/test_output/report.junit
+
+.sentryclirc
